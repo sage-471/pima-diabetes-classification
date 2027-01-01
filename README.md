@@ -25,7 +25,7 @@ This project compares a majority-class baseline, L2-regularized logistic regress
 
 ```
 ├── README.md
-├── final_project_pima_diabetes.ipynb   # full analysis, runs top to bottom (~25 s)
+├── Predicting_Diabetes_from_Routine_Clinical_Measurements_Regularized_Linear_Models,_Kernel_SVMs,_and_the_Bias–Complexity_Tradeoff.ipynb  # full analysis, runs top to bottom (~25 s)
 ├── Alex Manjoro pima Report.pdf # written report
 ├── pima-indians-diabetes.csv            # dataset (see Data section)
 └── figures/                             # plots used in this README
